@@ -1,0 +1,104 @@
+nav {
+  max-width: 900px;
+  margin: 50px auto;
+  background-color: bisque;
+  font-size: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+.menu-horizontal {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+
+
+.menu-horizontal > li {
+  position: relative;
+}
+
+
+.menu-horizontal > li > a {
+  display: block;
+  padding: 15px 25px;
+  color: rgb(50, 50, 50);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.menu-horizontal > li:hover {
+  background-color: coral;
+}
+
+
+.menu-vertical {
+  position: absolute;
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  width: 200px;
+  background-color: #333;
+  margin: 0;
+  padding: 0;
+  border-radius: 0 0 8px 8px;
+  z-index: 10;
+}
+
+
+.menu-horizontal li:hover .menu-vertical {
+  display: flex;
+}
+
+
+.menu-vertical li a {
+  display: block;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+
+.menu-vertical li a:hover {
+  background-color: #555;
+}
+img{
+  border-radius: 50%;
+  border: 5px;
+}
+body {
+  font-size: 2.5em;
+    font-family: 'Georgia', serif;
+    font-family: 'Georgia', serif;
+    background-image: url(fondo\ contexto\ historico.jpg);
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #411e01;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+img{
+  border-radius: 50%;
+  border: 5px;
+}
+body {
+  background-image: url(fondo\ contexto\ historico.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-attachment: fixed;
+}
+
+body {
+      margin: 0;
+      height: 100vh;
+      display: grid;
+      place-items: center;
+    }

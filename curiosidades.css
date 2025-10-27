@@ -1,0 +1,147 @@
+nav {
+  max-width: 900px;
+  margin: 50px auto;
+  background-color: bisque;
+  font-size: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+
+.menu-horizontal {
+  list-style: none;
+  display: flex;
+  justify-content: space-around;
+  margin: 0;
+  padding: 0;
+}
+
+
+.menu-horizontal > li {
+  position: relative;
+}
+
+
+.menu-horizontal > li > a {
+  display: block;
+  padding: 15px 25px;
+  color: rgb(50, 50, 50);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+.menu-horizontal > li:hover {
+  background-color: coral;
+}
+
+
+.menu-vertical {
+  position: absolute;
+  display: none;
+  flex-direction: column;
+  list-style: none;
+  width: 200px;
+  background-color: #333;
+  margin: 0;
+  padding: 0;
+  border-radius: 0 0 8px 8px;
+  z-index: 10;
+}
+
+
+.menu-horizontal li:hover .menu-vertical {
+  display: flex;
+}
+
+
+.menu-vertical li a {
+  display: block;
+  color: white;
+  padding: 12px 20px;
+  text-decoration: none;
+}
+
+
+.menu-vertical li a:hover {
+  background-color: #555;
+}
+body {
+    background-image: url(fondo\ contexto\ historico.jpg);
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    text-align: center;
+    margin: 0;
+    padding: 0;
+}
+
+
+h1 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+h2 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+h3 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+h4 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+h5 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
+h6 {
+    font-size: 1.4em;
+    color: #5e4632;
+    margin-top: 20px;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+    line-height: 1.6;
+}
+
+
